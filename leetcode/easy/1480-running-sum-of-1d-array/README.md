@@ -46,9 +46,9 @@ Output: [3,4,6,16,17]
 ## Solution
 
 **Language:** C  
-**Runtime:** 1 ms (beats 5.63%)  
-**Memory:** 11.8 MB (beats 36.45%)  
-**Submitted:** 2026-11-28T06:54:14.807Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 11.9 MB (beats 14.71%)  
+**Submitted:** 2026-11-28T06:57:01.545Z  
 
 ```c
 int* runningSum(int* nums, int numsSize, int* returnSize) {
